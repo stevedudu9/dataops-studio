@@ -1,0 +1,13 @@
+customer_id,name,email,age,salary,signup_date,country,segment,churned
+C001,Ada Lovelace,ada@example.com,37,98000,2024-01-14,US,Enterprise,0
+C002,Grace Hopper,grace@example.com,85,125000,2023-11-02,US,Enterprise,0
+C003,Katherine Johnson,katherine@example.com,104,118000,2022-07-09,US,Public Sector,0
+C004,Alan Turing,alan.example.com,41,,-2099-01-01,UK,Research,1
+C005,Dorothy Vaughan,dorothy@example.com,98,102000,2023-03-21,US,Public Sector,0
+C006,John Doe,john@example.com,-3,45000,2024-04-12,US,SMB,1
+C007,Jane Smith,jane@example.com,29,0,2024-05-19,CA,SMB,0
+C008,Jane Smith,jane@example.com,29,0,2024-05-19,CA,SMB,0
+C009,Mary Jackson,mary@example.com,101,111000,2021-10-25,US,Public Sector,0
+C010,Tim Berners-Lee,tim@example.com,68,150000,2024-02-08,UK,Enterprise,0
+C011,No Email,,44,73000,2024-03-17,DE,Midmarket,1
+C012,Future Person,future@example.com,52,88000,2099-12-31,FR,Enterprise,0
