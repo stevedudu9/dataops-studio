@@ -2,6 +2,10 @@
 
 DataOps Studio is an interactive Streamlit application for preparing structured datasets before analytics or machine learning. It provides data ingestion, quality scoring, automated cleaning, transformation, validation rules, profiling, dataset comparison, drift detection, recommendations, and exportable reports.
 
+## Live Demo
+
+Try the deployed application: [DataOps Studio on Streamlit Community Cloud](https://stevedudu9-dataops-studio-app-5uhbxe.streamlit.app/)
+
 ## Quick Start
 
 From this folder, run:
