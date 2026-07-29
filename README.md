@@ -1,47 +1,69 @@
 # DataOps Studio
 
-DataOps Studio is an interactive Streamlit application for preparing structured datasets before analytics or machine learning. It provides data ingestion, quality scoring, automated cleaning, transformation, validation rules, profiling, dataset comparison, drift detection, recommendations, and exportable reports.
+[![Live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://stevedudu9-dataops-studio-app-5uhbxe.streamlit.app/) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?logo=github)](https://github.com/stevedudu9/dataops-studio) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Live Demo
+DataOps Studio is an interactive data-engineering and data-quality portfolio project. It brings data profiling, quality checks, and operational analytics into one accessible workflow.
 
-Try the deployed application: [DataOps Studio on Streamlit Community Cloud](https://stevedudu9-dataops-studio-app-5uhbxe.streamlit.app/)
+## Screenshots
 
-## Quick Start
+![DataOps Studio workflow](demo/demo_storyboard.gif)
 
-From this folder, run:
+## Features
 
-```powershell
-& "C:\Users\steve\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" -m streamlit run app.py
+- Data profiling and quality assessment
+- Data-engineering workflow exploration
+- Sample-data driven demonstrations
+- Interactive Streamlit reporting views
+
+## Technology stack
+
+Python, Streamlit, pandas, data-quality tooling, and YAML-based deployment configuration.
+
+## Installation
+
+```bash
+git clone https://github.com/stevedudu9/dataops-studio.git
+cd dataops-studio
+python -m pip install -r requirements.txt
 ```
 
-Then open the local URL Streamlit prints in the terminal.
+## Running locally
 
-## What It Includes
+```bash
+streamlit run app.py
+```
 
-- CSV, Excel, and JSON upload
-- Dataset preview and file metadata
-- Data quality score from missingness, duplicates, type issues, constants, cardinality, outliers, and imbalance
-- Automated cleaning with logs
-- Transformations including scaling, normalization, date features, and encoding
-- Business validation rule engine
-- Profiling charts and statistics
-- Dataset version comparison and schema comparison
-- Drift detection for numeric and categorical columns
-- AI-style data quality recommendations
-- Simple pipeline builder and report export
+## Project structure
 
-## Technologies Used
+```text
+app.py            Streamlit application
+sample_data/      Demonstration datasets
+demo/             Demonstration media
+.streamlit/       Streamlit configuration
+requirements.txt  Python dependencies
+```
 
-- Python
-- Streamlit
-- Pandas
-- NumPy
-- SciPy
-- Plotly
-- OpenPyXL
+## Methodology
 
-Scaling and encoding are implemented with Pandas and NumPy. Scikit-learn is not required for this version.
+The project profiles input data, surfaces quality signals, and presents operational findings in an interactive workflow. It is designed to demonstrate practical DataOps thinking rather than replace a production data platform.
 
-## Sample Data
+## Validation and testing
 
-Use `sample_data/customer_quality_sample.csv` to exercise missing values, duplicates, invalid email, impossible age/salary, future dates, and class imbalance.
+Use the included sample data to validate the expected quality signals and application flow after dependency changes.
+
+## Limitations
+
+The project uses demonstration data and local/cloud-app configuration; production integrations, governance controls, and service-level monitoring are outside its scope.
+
+## Future improvements
+
+- Add repeatable automated checks for sample-data transformations.
+- Document production connector contracts separately from the demo.
+
+## License
+
+Distributed under the [MIT License](LICENSE).
+
+---
+
+Built by [Steve Dudu](https://github.com/stevedudu9) · [Portfolio](https://github.com/stevedudu9/data-portfolio)
