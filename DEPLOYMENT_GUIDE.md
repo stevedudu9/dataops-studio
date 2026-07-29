@@ -34,7 +34,7 @@ This folder includes `render.yaml` and `Procfile`.
 Run:
 
 ```powershell
-& "C:\Users\steve\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" -m streamlit run app.py
+python -m streamlit run app.py
 ```
 
 Then verify:
